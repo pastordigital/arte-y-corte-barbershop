@@ -8,7 +8,7 @@ import AccordionGallery from '../components/rb/AccordionGallery';
 import Counter from '../components/rb/Counter';
 import SplitText from '../components/rb/SplitText';
 import Icon, { Pole } from '../Icons';
-import { BOARD, CUTS, DATOS, GALLERY, img, MARQUEE, RITUAL, srcSet, WHY } from '../data';
+import { BRAND, BOARD, CUTS, DATOS, GALLERY, img, MARQUEE, RITUAL, srcSet, WHY } from '../data';
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -116,8 +116,8 @@ export function Cuts({ onPick }) {
               <Pole size="md" />
               <p>¿Tienes una foto de referencia?</p>
               <a href="#reservar" className="btn btn--red">
-                Mándala por WhatsApp
-                <Icon name="whatsapp" size={17} strokeWidth={1.6} />
+                {BRAND.whatsapp ? 'Mándala por WhatsApp' : 'Tráela a tu turno'}
+                <Icon name={BRAND.whatsapp ? 'whatsapp' : 'calendar'} size={17} strokeWidth={1.6} />
               </a>
             </div>
           </li>
@@ -133,7 +133,7 @@ export function Board({ onPick }) {
     <section className="board deco" id="servicios">
       <div className="board__stripes" aria-hidden="true" data-speed="0.15" />
       <div className="wrap">
-        <Head kicker="La pizarra" title="Servicios" em="de la casa." lead="Duración aproximada de cada servicio. Pregunta por precios y combos por WhatsApp." center />
+        <Head kicker="La pizarra" title="Servicios" em="de la casa." lead="Duración aproximada de cada servicio. Pregunta por precios y combos al 6228-2338." center />
         <div className="board__grid">
           {BOARD.map((g, gi) => (
             <AnimatedContent key={g.group} distance={40} delay={gi * 0.08} blur={6} className="board__col">

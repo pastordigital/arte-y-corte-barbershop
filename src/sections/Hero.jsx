@@ -127,7 +127,7 @@ export default function Hero() {
 
           <p className="hero__lead reveal-soft">
             <strong>Tu barbería en Vía Argentina.</strong> Fades que no se ven escalonados, barbas perfiladas a navaja y toalla caliente
-            para cerrar. Reserva tu turno por WhatsApp y llega directo al sillón.
+            para cerrar. Reserva tu turno por teléfono y llega directo al sillón.
           </p>
 
           <div className="hero__ctas reveal-soft">

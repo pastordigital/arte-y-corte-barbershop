@@ -8,8 +8,8 @@ export const BRAND = {
   // Instagram por confirmar con el cliente. Mientras esté vacío, el botón no aparece.
   instagram: '',
   instagramHandle: '',
-  // WhatsApp de citas (número publicado en Google Maps). Si se vacía, los botones llaman al teléfono.
-  whatsapp: '50762282338',
+  // El 6228-2338 no tiene WhatsApp (confirmado). Mientras esté vacío, los botones llaman al teléfono.
+  whatsapp: '',
   phone: '6228-2338',
   tel: '+50762282338',
   maps: 'https://maps.google.com/?cid=7532611781456203193',
@@ -174,6 +174,6 @@ export const DATOS = [
 export const WHY = [
   { icon: 'razor', title: 'Navaja de verdad', text: 'Contornos y barbas a navaja, con hoja nueva para cada cliente.' },
   { icon: 'shield', title: 'Todo desinfectado', text: 'Máquinas, peines y capas limpios entre cada turno.' },
-  { icon: 'clock', title: 'Tu turno se respeta', text: 'Reserva por WhatsApp y llegas directo al sillón.' },
+  { icon: 'clock', title: 'Tu turno se respeta', text: 'Reserva por teléfono y llegas directo al sillón.' },
   { icon: 'pin', title: 'En plena Vía Argentina', text: 'En El Cangrejo, fácil de llegar desde el trabajo o la universidad.' }
 ];

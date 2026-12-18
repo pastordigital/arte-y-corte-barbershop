@@ -60,11 +60,11 @@ export function Booking({ service, onService }) {
           <h2 className="head__title">
             Tu sillón, <em>apartado en un mensaje.</em>
           </h2>
-          <p className="head__lead">Elige el corte, el día y la hora: te armamos el mensaje para WhatsApp. Solo toca enviar y te confirmamos.</p>
+          <p className="head__lead">{BRAND.whatsapp ? 'Elige el corte, el día y la hora: te armamos el mensaje para WhatsApp. Solo toca enviar y te confirmamos.' : 'Elige el corte, el día y la hora, y llámanos para confirmar tu turno. Te dejamos el pedido listo para que no se te olvide nada.'}</p>
           <div className="booking__ticket" aria-live="polite">
             <span className="booking__ticket-top">
-              <Icon name="whatsapp" size={16} strokeWidth={1.6} />
-              Tu mensaje
+              <Icon name={BRAND.whatsapp ? 'whatsapp' : 'calendar'} size={16} strokeWidth={1.6} />
+              {BRAND.whatsapp ? 'Tu mensaje' : 'Tu pedido'}
               <b>Nº {String(new Date().getDate()).padStart(2, '0')}{String(new Date().getMonth() + 1).padStart(2, '0')}</b>
             </span>
             <p>{message}</p>
@@ -129,7 +129,7 @@ export function Booking({ service, onService }) {
                 Llamar
               </a>
             </div>
-            <p className="booking__hint">WhatsApp {BRAND.phone} · Vía Argentina</p>
+            <p className="booking__hint">Tel. {BRAND.phone} · Vía Argentina</p>
           </form>
         </AnimatedContent>
       </div>
@@ -211,7 +211,7 @@ export function Footer() {
           <div>
             <h3>Contacto</h3>
             <p>
-              WhatsApp · <a href={contactLink('¡Hola, Arte & Corte!')}>{BRAND.phone}</a>
+              {BRAND.whatsapp ? 'WhatsApp' : 'Teléfono'} · <a href={contactLink('¡Hola, Arte & Corte!')}>{BRAND.phone}</a>
             </p>
             <p>{BRAND.address}</p>
             <p>Ciudad de Panamá</p>
@@ -281,9 +281,7 @@ export function SocialRail() {
 
   const links = [
     BRAND.instagram && { name: 'instagram', label: `Instagram ${BRAND.instagramHandle}`, href: BRAND.instagram, ext: true },
-    BRAND.whatsapp
-      ? { name: 'whatsapp', label: `WhatsApp ${BRAND.phone}`, href: contactLink(HELLO), ext: true }
-      : { name: 'phone', label: `Llamar al ${BRAND.phone}`, href: `tel:${BRAND.tel}` },
+    BRAND.whatsapp && { name: 'whatsapp', label: `WhatsApp ${BRAND.phone}`, href: contactLink(HELLO), ext: true },
     { name: 'phone', label: `Llamar al ${BRAND.phone}`, href: `tel:${BRAND.tel}` },
     { name: 'calendar', label: 'Reservar turno', href: '#reservar' },
     { name: 'map', label: 'Cómo llegar', href: BRAND.maps, ext: true }
