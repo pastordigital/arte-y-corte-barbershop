@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /video-braga.mp4
+
+Sitemap: https://braga-barbershop.pastor-digitalpty.workers.dev/sitemap.xml
