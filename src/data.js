@@ -57,9 +57,9 @@ const PHOTOS = {
   towel: 'photo-1596728325488-58c87691e9af',
   classic: 'photo-1635273051937-a0ddef9573b6',
   kid: 'photo-1521490683712-35a1cb235d1c',
-  fadeBack: 'photo-1595476108010-b4d1f102b1b1',
-  pole: 'photo-1493256338651-d82f7acb2b38',
-  portrait: 'photo-1622286346003-c5c7e63b1088',
+  fadeBack: 'photo-1493256338651-d82f7acb2b38',
+  pole: 'photo-1519500528352-2d1460418d41',
+  portrait: 'photo-1618049049816-43a00d5b0c3d',
   combs: 'photo-1587909209111-5097ee578ec3',
   redChair: 'photo-1592647420148-bfcc177e2117',
   shave: 'photo-1503951914875-452162b0f3f1'

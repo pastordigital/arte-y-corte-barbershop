@@ -28,7 +28,7 @@ function Seal() {
         <path id="sealPath" d="M100 100m-82 0a82 82 0 1 1 164 0a82 82 0 1 1 -164 0" />
       </defs>
       <text>
-        <textPath href="#sealPath">BRAGA BARBERSHOP · NATÁ DE LOS CABALLEROS · FADE & NAVAJA ·</textPath>
+        <textPath href="#sealPath" textLength="505" lengthAdjust="spacing">BRAGA BARBERSHOP · NATÁ · FADE & NAVAJA ·</textPath>
       </text>
     </svg>
   );
