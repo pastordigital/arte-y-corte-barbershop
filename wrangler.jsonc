@@ -1,6 +1,6 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "braga-barbershop",
+  "name": "arte-y-corte-barbershop",
   "compatibility_date": "2025-09-01",
   "workers_dev": true,
   "preview_urls": true,

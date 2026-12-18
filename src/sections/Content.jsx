@@ -224,7 +224,7 @@ export function Ritual() {
         </div>
 
         <div className="ritual__text">
-          <Head kicker="El ritual Braga" title="Cuatro pasos," em="cero prisa." light />
+          <Head kicker="El ritual Arte & Corte" title="Cuatro pasos," em="cero prisa." light />
           <ol className="ritual__steps">
             {RITUAL.map((s, i) => (
               <li key={s.n} className={`ritual__step${i === active ? ' is-active' : ''}`}>

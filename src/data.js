@@ -1,42 +1,42 @@
-// Contenido editable del sitio de Braga Barbershop (Natá, Coclé, Panamá).
+// Contenido editable del sitio de Arte & Corte Barbershop (Vía Argentina, Ciudad de Panamá).
 // Teléfono, horario, cortes, servicios y fotos viven aquí: se cambian sin tocar el diseño.
 
 export const BRAND = {
-  name: 'Braga Barbershop',
-  short: 'Braga',
-  tagline: 'Barbería · Natá, Coclé',
-  // Si se vacía, el botón de Instagram no aparece.
-  instagram: 'https://www.instagram.com/bragabarbers/',
-  instagramHandle: '@bragabarbers',
+  name: 'Arte & Corte Barbershop',
+  short: 'Arte & Corte',
+  tagline: 'Barbería · Vía Argentina',
+  // Instagram por confirmar con el cliente. Mientras esté vacío, el botón no aparece.
+  instagram: '',
+  instagramHandle: '',
   // WhatsApp de citas (número publicado en Google Maps). Si se vacía, los botones llaman al teléfono.
-  whatsapp: '50768065156',
-  phone: '6806-5156',
-  tel: '+50768065156',
-  maps: 'https://maps.google.com/?cid=4920088456660944412',
-  embed: 'https://maps.google.com/maps?q=8.341916,-80.5255323&z=16&output=embed',
-  address: 'Manzana 020401, Natá',
-  area: 'Natá de los Caballeros · Coclé'
+  whatsapp: '50762282338',
+  phone: '6228-2338',
+  tel: '+50762282338',
+  maps: 'https://maps.google.com/?cid=7532611781456203193',
+  embed: 'https://maps.google.com/maps?q=8.9887654,-79.5288189&z=16&output=embed',
+  address: 'Vía Argentina, El Cangrejo',
+  area: 'Ciudad de Panamá'
 };
 
 // Enlace para escribir o llamar: WhatsApp si existe, si no el teléfono.
 export const contactLink = text =>
   BRAND.whatsapp ? `https://wa.me/${BRAND.whatsapp}?text=${encodeURIComponent(text)}` : `tel:${BRAND.tel}`;
 
-// Horario de muestra (Google Maps dice "abierto 24 horas", por confirmar con el cliente).
+// Horario según Google Maps (domingo por confirmar con el cliente).
 // Día: 0 = domingo … 6 = sábado. [apertura, cierre] en horas.
 export const SCHEDULE = {
-  0: [9, 15],
-  1: [9, 20],
-  2: [9, 20],
-  3: [9, 20],
-  4: [9, 20],
-  5: [9, 20],
-  6: [8, 20]
+  0: null,
+  1: [10, 20],
+  2: [10, 20],
+  3: [10, 20],
+  4: [10, 20],
+  5: [10, 20],
+  6: [10, 20]
 };
 export const HOURS = [
-  ['Lunes a viernes', '9:00 a.m. – 8:00 p.m.'],
-  ['Sábado', '8:00 a.m. – 8:00 p.m.'],
-  ['Domingo', '9:00 a.m. – 3:00 p.m.']
+  ['Lunes a viernes', '10:00 a.m. – 8:00 p.m.'],
+  ['Sábado', '10:00 a.m. – 8:00 p.m.'],
+  ['Domingo', 'Consultar']
 ];
 
 // Fotos de muestra (Unsplash). Reemplazar por fotos reales de la barbería y de sus cortes.
@@ -81,7 +81,7 @@ export const NAV_ITEMS = [
   },
   {
     label: 'La barbería',
-    description: 'El ritual Braga y nuestros trabajos.',
+    description: 'El ritual Arte & Corte y nuestros trabajos.',
     links: [
       { label: 'El ritual', href: '#ritual' },
       { label: 'Trabajos', href: '#trabajos' },
@@ -90,7 +90,7 @@ export const NAV_ITEMS = [
   },
   {
     label: 'Visítanos',
-    description: 'Natá de los Caballeros, Coclé.',
+    description: 'Vía Argentina, El Cangrejo.',
     links: [
       { label: 'Reservar turno', href: '#reservar' },
       { label: 'Cómo llegar', href: '#visitanos' }
@@ -98,7 +98,7 @@ export const NAV_ITEMS = [
   }
 ];
 
-export const MARQUEE = 'Fade ✦ Barba ✦ Navaja ✦ Diseños ✦ Taper ✦ Toalla caliente ✦ Natá ✦ ';
+export const MARQUEE = 'Fade ✦ Barba ✦ Navaja ✦ Diseños ✦ Taper ✦ Toalla caliente ✦ Vía Argentina ✦ ';
 
 // Catálogo de cortes (sección con scroll horizontal).
 export const CUTS = [
@@ -148,11 +148,11 @@ export const SERVICE_OPTIONS = [
   ...BOARD.flatMap(g => g.items.map(i => i.name))
 ].filter((v, i, a) => a.indexOf(v) === i);
 
-// El ritual Braga, paso a paso.
+// El ritual Arte & Corte, paso a paso.
 export const RITUAL = [
   { n: '01', title: 'La consulta', text: 'Nos cuentas qué quieres, miramos tu tipo de pelo y la forma de tu cara. Si traes foto, mejor.', photo: 'cutting' },
   { n: '02', title: 'El corte', text: 'Máquina, tijera y paciencia. El degradado se trabaja por capas hasta que no se vea ni un escalón.', photo: 'clipper' },
-  { n: '03', title: 'La navaja', text: 'Contornos, patillas y barba perfilados a navaja. Ahí está la diferencia entre un corte y un corte Braga.', photo: 'razor' },
+  { n: '03', title: 'La navaja', text: 'Contornos, patillas y barba perfilados a navaja. Ahí está la diferencia entre un corte y un corte de Arte & Corte.', photo: 'razor' },
   { n: '04', title: 'Toalla caliente', text: 'Vapor, bálsamo y el acabado final. Te levantas del sillón listo para la foto.', photo: 'towel' }
 ];
 
@@ -165,7 +165,7 @@ export const GALLERY = [
 ];
 
 export const DATOS = [
-  { value: 1522, label: 'Año en que se fundó Natá de los Caballeros, uno de los pueblos más antiguos del Pacífico americano.', plain: true },
+  { value: 5, suffix: '★', label: 'Nuestra calificación en Google Maps. Queremos que la próxima opinión sea la tuya.' },
   { value: 3, suffix: ' sem.', label: 'Lo que dura un fade bien definido. Después de eso, toca volver al sillón.' },
   { value: 1, suffix: ' cm', label: 'Más o menos lo que crece tu pelo en un mes. Por eso el degradado se pierde rápido.' },
   { value: 1540, label: 'Año en que Londres unió en un solo gremio a barberos y cirujanos. De ahí viene el poste rojo y blanco.', plain: true }
@@ -175,5 +175,5 @@ export const WHY = [
   { icon: 'razor', title: 'Navaja de verdad', text: 'Contornos y barbas a navaja, con hoja nueva para cada cliente.' },
   { icon: 'shield', title: 'Todo desinfectado', text: 'Máquinas, peines y capas limpios entre cada turno.' },
   { icon: 'clock', title: 'Tu turno se respeta', text: 'Reserva por WhatsApp y llegas directo al sillón.' },
-  { icon: 'pin', title: 'Aquí en Natá', text: 'No tienes que ir a Penonomé ni a Aguadulce para un buen fade.' }
+  { icon: 'pin', title: 'En plena Vía Argentina', text: 'En El Cangrejo, fácil de llegar desde el trabajo o la universidad.' }
 ];

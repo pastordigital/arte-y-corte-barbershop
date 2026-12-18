@@ -1,6 +1,6 @@
-# Braga Barbershop
+# Arte & Corte Barbershop
 
-Sitio web de Braga Barbershop, Natá de los Caballeros, Coclé, Panamá. Fades, barba y navaja.
+Sitio web de Arte & Corte Barbershop, Vía Argentina, Ciudad de Panamá. Fades, barba y navaja.
 
 - Vite + React + componentes de React Bits + GSAP + Lenis
 - Contenido editable en `src/data.js` (WhatsApp, horario, cortes, servicios, ritual, datos y fotos).

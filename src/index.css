@@ -1,4 +1,4 @@
-/* Braga Barbershop · Natá de los Caballeros
+/* Arte & Corte Barbershop · Vía Argentina
    Tinta, hueso y rojo de poste. Anton + Mr Dafoe + Space Grotesk (fuentes propias en /public/fonts). */
 
 @font-face {
@@ -621,7 +621,7 @@ select {
   font-family: var(--sans);
   font-size: 12px;
   font-weight: 600;
-  letter-spacing: 0.56em;
+  letter-spacing: 0.58em;
   fill: var(--bone);
   filter: drop-shadow(0 4px 10px rgba(0, 0, 0, 0.6));
 }

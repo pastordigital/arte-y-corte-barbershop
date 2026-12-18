@@ -7,7 +7,7 @@ import { useOpenStatus } from '../useOpen';
 import GoldDust from '../components/GoldDust';
 
 const ctaIcon = BRAND.whatsapp ? 'whatsapp' : 'phone';
-const HELLO = '¡Hola, Braga Barbershop! Quisiera reservar un turno.';
+const HELLO = '¡Hola, Arte & Corte! Quisiera reservar un turno.';
 const TIMES = ['8:00 a.m.', '9:00 a.m.', '10:00 a.m.', '11:00 a.m.', '12:00 p.m.', '1:00 p.m.', '2:00 p.m.', '3:00 p.m.', '4:00 p.m.', '5:00 p.m.', '6:00 p.m.', '7:00 p.m.'];
 
 export function Booking({ service, onService }) {
@@ -25,7 +25,7 @@ export function Booking({ service, onService }) {
   const niceDate = picked ? picked.toLocaleDateString('es-PA', { weekday: 'long', day: 'numeric', month: 'long' }) : '';
 
   const message = [
-    '¡Hola, Braga Barbershop!',
+    '¡Hola, Arte & Corte!',
     name ? `Soy ${name}.` : '',
     `Quisiera un turno para ${service || 'un corte'}`,
     niceDate ? `el ${niceDate}` : '',
@@ -129,7 +129,7 @@ export function Booking({ service, onService }) {
                 Llamar
               </a>
             </div>
-            <p className="booking__hint">WhatsApp {BRAND.phone} · Natá, Coclé</p>
+            <p className="booking__hint">WhatsApp {BRAND.phone} · Vía Argentina</p>
           </form>
         </AnimatedContent>
       </div>
@@ -148,7 +148,7 @@ export function Visit() {
             Visítanos
           </span>
           <h2 className="head__title">
-            Te esperamos <em>en Natá.</em>
+            Te esperamos <em>en Vía Argentina.</em>
           </h2>
           <p className="visit__addr">
             <Icon name="pin" size={18} strokeWidth={1.5} />
@@ -181,10 +181,10 @@ export function Visit() {
         </AnimatedContent>
 
         <AnimatedContent distance={40} delay={0.1} blur={6} className="visit__map">
-          <iframe title="Mapa de Braga Barbershop en Natá, Coclé" src={BRAND.embed} loading="lazy" referrerPolicy="no-referrer-when-downgrade" />
+          <iframe title="Mapa de Arte & Corte Barbershop en Vía Argentina" src={BRAND.embed} loading="lazy" referrerPolicy="no-referrer-when-downgrade" />
           <span className="visit__pin">
             <Badge size={34} />
-            Braga · Natá
+            Arte & Corte
           </span>
         </AnimatedContent>
       </div>
@@ -200,21 +200,21 @@ export function Footer() {
       </div>
       <div className="wrap">
         <div className="footer__big" aria-hidden="true">
-          <span>BRAGA</span>
-          <em>barbershop</em>
+          <span>ARTE</span>
+          <em>&amp; corte</em>
         </div>
         <div className="footer__grid">
           <div>
             <Logo />
-            <p className="footer__tag">Barbería en Natá de los Caballeros, Coclé. Fades, barbas a navaja y toalla caliente.</p>
+            <p className="footer__tag">Barbería en Vía Argentina, El Cangrejo. Fades, barbas a navaja y toalla caliente.</p>
           </div>
           <div>
             <h3>Contacto</h3>
             <p>
-              WhatsApp · <a href={contactLink('¡Hola, Braga Barbershop!')}>{BRAND.phone}</a>
+              WhatsApp · <a href={contactLink('¡Hola, Arte & Corte!')}>{BRAND.phone}</a>
             </p>
             <p>{BRAND.address}</p>
-            <p>Natá, Coclé, Panamá</p>
+            <p>Ciudad de Panamá</p>
           </div>
           <div>
             <h3>Horario</h3>
@@ -290,8 +290,8 @@ export function SocialRail() {
   ].filter(Boolean);
 
   return (
-    <nav className="social-rail" aria-label="Redes y contacto de Braga Barbershop">
-      <span className="social-rail__handle">{BRAND.instagramHandle || 'Braga · Natá'}</span>
+    <nav className="social-rail" aria-label="Redes y contacto de Arte & Corte Barbershop">
+      <span className="social-rail__handle">{BRAND.instagramHandle || 'Arte & Corte'}</span>
       <span className="social-rail__track" ref={fillRef} aria-hidden="true">
         <span className="social-rail__fill" />
       </span>

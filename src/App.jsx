@@ -109,7 +109,7 @@ export default function App() {
       <header className="site-nav">
         <CardNav
           logo={<Logo />}
-          logoAlt="Braga Barbershop"
+          logoAlt="Arte & Corte Barbershop"
           logoHref="#inicio"
           items={NAV_ITEMS}
           cta={{ label: 'Reservar turno', href: '#reservar' }}

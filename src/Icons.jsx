@@ -180,7 +180,7 @@ export function Pole({ size = 'md', className = '' }) {
   );
 }
 
-// Logo provisional: "Braga" en letra de firma sobre el escudo de navajas. Reemplazable por el logo oficial.
+// Logo provisional: monograma AC sobre el escudo de navajas. Reemplazable por el logo oficial.
 export function Badge({ size = 44, className = '' }) {
   return (
     <svg width={size} height={size} viewBox="0 0 64 64" className={`badge ${className}`} aria-hidden="true">
@@ -191,7 +191,7 @@ export function Badge({ size = 44, className = '' }) {
         <path d="M20 20l24 24" />
       </g>
       <circle cx="32" cy="32" r="9" fill="#c8321e" />
-      <text x="32" y="36.5" textAnchor="middle" fill="#ece4d6" fontFamily="Anton, Impact, sans-serif" fontSize="12">B</text>
+      <text x="32" y="36" textAnchor="middle" fill="#ece4d6" fontFamily="Anton, Impact, sans-serif" fontSize="10.5">AC</text>
     </svg>
   );
 }
@@ -201,8 +201,8 @@ export function Logo() {
     <span className="logo">
       <Badge size={40} />
       <span className="logo__stack">
-        <span className="logo__word">Braga</span>
-        <span className="logo__sub">barbershop · Natá</span>
+        <span className="logo__word">Arte &amp; Corte</span>
+        <span className="logo__sub">barbershop · vía argentina</span>
       </span>
     </span>
   );

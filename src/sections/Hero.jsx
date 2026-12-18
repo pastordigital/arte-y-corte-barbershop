@@ -28,7 +28,7 @@ function Seal() {
         <path id="sealPath" d="M100 100m-82 0a82 82 0 1 1 164 0a82 82 0 1 1 -164 0" />
       </defs>
       <text>
-        <textPath href="#sealPath">BRAGA BARBERSHOP · NATÁ · FADE & NAVAJA ·</textPath>
+        <textPath href="#sealPath">ARTE & CORTE · VÍA ARGENTINA · FADE & NAVAJA ·</textPath>
       </text>
     </svg>
   );
@@ -84,7 +84,7 @@ export default function Hero() {
           <span />
         </div>
         <div className="hero__word" data-slide="-1">
-          BRAGA
+          ARTE
         </div>
         <div className="hero__stripes" />
         <GoldDust density={compact ? 45 : 80} maxSize={2.2} color="232, 120, 70" speed={0.9} />
@@ -101,7 +101,7 @@ export default function Hero() {
           <h1 className="hero__title">
             <SplitText
               tag="span"
-              text="El fade de"
+              text="Arte en"
               className="hero__line"
               splitType="chars"
               effect="rise"
@@ -113,7 +113,7 @@ export default function Hero() {
             />
             <SplitText
               tag="span"
-              text="los Caballeros."
+              text="cada corte."
               className="hero__line hero__line--script"
               splitType="words"
               effect="rise"
@@ -126,7 +126,7 @@ export default function Hero() {
           </h1>
 
           <p className="hero__lead reveal-soft">
-            <strong>Tu barbería en Natá, Coclé.</strong> Fades que no se ven escalonados, barbas perfiladas a navaja y toalla caliente
+            <strong>Tu barbería en Vía Argentina.</strong> Fades que no se ven escalonados, barbas perfiladas a navaja y toalla caliente
             para cerrar. Reserva tu turno por WhatsApp y llega directo al sillón.
           </p>
 
@@ -134,7 +134,7 @@ export default function Hero() {
             <Magnet padding={60} magnetStrength={6}>
               <StarBorder
                 as="a"
-                href={contactLink('¡Hola, Braga Barbershop! Quisiera reservar un turno.')}
+                href={contactLink('¡Hola, Arte & Corte! Quisiera reservar un turno.')}
                 theme="dark"
                 color="#ffd2b8"
                 trailColor="#ffffff"
@@ -167,8 +167,8 @@ export default function Hero() {
               <span>contornos a navaja</span>
             </li>
             <li>
-              <strong>1522</strong>
-              <span>Natá, pueblo con historia</span>
+              <strong>10–8</strong>
+              <span>lunes a sábado</span>
             </li>
           </ul>
         </div>
